@@ -1,11 +1,12 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.7.20)  26 JUL 2026 09:20
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.10.17)  18 NOV 2026 21:55
 entering extended mode
  restricted \write18 enabled.
+ file:line:error style messages enabled.
  %&-line parsing enabled.
 **MonlongJeanCV.tex
 (./MonlongJeanCV.tex
 LaTeX2e <2026-06-01>
-L3 programming layer <2026-06-18>
+L3 programming layer <2026-09-09>
 (./cv.cls
 Document Class: cv 
 (/home/jmonlong/.TinyTeX/texmf-dist/tex/latex/base/article.cls
@@ -74,7 +75,7 @@ Package color Info: Driver file: pdftex.def on input line 149.
  (/home/jmonlong/.TinyTeX/texmf-dist/tex/latex/graphics-def/pdftex.def
 File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
 ) (/home/jmonlong/.TinyTeX/texmf-dist/tex/latex/graphics/mathcolor.ltx)) (/home/jmonlong/.TinyTeX/texmf-dist/tex/latex/hyperref/hyperref.sty
-Package: hyperref 2026-06-17 v7.01r Hypertext links for LaTeX
+Package: hyperref 2026-10-09 v7.01s Hypertext links for LaTeX
  (/home/jmonlong/.TinyTeX/texmf-dist/tex/generic/iftex/iftex.sty
 Package: iftex 2024/12/12 v1.0g TeX engine tests
 ) (/home/jmonlong/.TinyTeX/texmf-dist/tex/latex/graphics/keyval.sty
@@ -118,7 +119,7 @@ Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO)
 \Hy@linkcounter=\count292
 \Hy@pagecounter=\count293
  (/home/jmonlong/.TinyTeX/texmf-dist/tex/latex/hyperref/pd1enc.def
-File: pd1enc.def 2026-06-17 v7.01r Hyperref: PDFDocEncoding definition (HO)
+File: pd1enc.def 2026-10-09 v7.01s Hyperref: PDFDocEncoding definition (HO)
 Now handling font encoding PD1 ...
 ... no UTF-8 mapping file for font encoding PD1
 ) (/home/jmonlong/.TinyTeX/texmf-dist/tex/generic/intcalc/intcalc.sty
@@ -126,7 +127,7 @@ Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
 )
 \Hy@SavedSpaceFactor=\count294
  (/home/jmonlong/.TinyTeX/texmf-dist/tex/latex/hyperref/puenc.def
-File: puenc.def 2026-06-17 v7.01r Hyperref: PDF Unicode definition (HO)
+File: puenc.def 2026-10-09 v7.01s Hyperref: PDF Unicode definition (HO)
 Now handling font encoding PU ...
 ... no UTF-8 mapping file for font encoding PU
 )
@@ -168,7 +169,7 @@ Package hyperref Info: PDF/A mode OFF on input line 6121.
 )
 Package hyperref Info: Driver: hpdftex.
  (/home/jmonlong/.TinyTeX/texmf-dist/tex/latex/hyperref/hpdftex.def
-File: hpdftex.def 2026-06-17 v7.01r Hyperref driver for pdfTeX
+File: hpdftex.def 2026-10-09 v7.01s Hyperref driver for pdfTeX
 \Fld@listcount=\count300
 \c@bookmark@seq@number=\count301
  (/home/jmonlong/.TinyTeX/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
@@ -218,15 +219,15 @@ Package graphics Info: Driver file: pdftex.def on input line 106.
 \smedskip=\skip63
 \ssmallskip=\skip64
 ) (/home/jmonlong/.TinyTeX/texmf-dist/tex/generic/babel/babel.sty
-Package: babel 2026/06/14 v26.9 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
+Package: babel 2026/10/15 v26.14 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
 \babel@savecnt=\count305
-LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input line 2084.
-LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input line 2086.
-LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input line 2088.
-LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input line 2089.
-LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) on input line 2090.
-LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) on input line 2092.
-LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) on input line 2117.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input line 2118.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input line 2120.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input line 2122.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input line 2123.
+LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) on input line 2124.
+LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) on input line 2126.
+LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) on input line 2151.
 \U@D=\dimen173
 \l@unhyphenated=\language5
  (/home/jmonlong/.TinyTeX/texmf-dist/tex/generic/babel/txtbabel.def)
@@ -234,7 +235,7 @@ LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) o
 \bbl@dirlevel=\count306
  (/home/jmonlong/.TinyTeX/texmf-dist/tex/generic/babel/locale/en/babel-english.tex)
 Package babel Info: Importing font and identification data for 'english'
-(babel)             from babel-en.ini. Reported on input line 4380.
+(babel)             from babel-en.ini. Reported on input line 4494.
  (/home/jmonlong/.TinyTeX/texmf-dist/tex/generic/babel-english/english.ldf
 Language: english 2017/06/06 v3.3r English support from the babel system
 Package babel Info: Hyphen rules for 'canadian' set to \l@english
@@ -262,7 +263,7 @@ LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
 )) (/home/jmonlong/.TinyTeX/texmf-dist/tex/latex/natbib/bibentry.sty
 Package: bibentry 2007/10/30 1.5 (PWD)
 ) (/home/jmonlong/.TinyTeX/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
-File: l3backend-pdftex.def 2026-02-18 L3 backend support: PDF output (pdfTeX)
+File: l3backend-pdftex.def 2026-07-20 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count307
 ) (./MonlongJeanCV.aux)
 \openout1 = `MonlongJeanCV.aux'.
@@ -329,7 +330,7 @@ Package hyperref Info: Link coloring ON on input line 45.
 
 Package babel Info: Main language set to 'english'.
 
-! LaTeX Error: Unicode character ​ (U+200B)
+./MonlongJeanCV.tex:60: LaTeX Error: Unicode character ​ (U+200B)
                not set up for use with LaTeX.
 
 See the LaTeX manual or LaTeX Companion for explanation.
@@ -338,16 +339,11 @@ Type  H <return>  for immediate help.
                                                   
 l.60 \end{heading}
                   
-? 
-! Interruption.
-\GenericError  ...                                
-                                                  \endgroup 
-l.60 \end{heading}
-                  
-? q
-OK, entering \batchmode...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
 LaTeX Font Info:    Trying to load font information for U+msa on input line 60.
- (/home/jmonlong/.TinyTeX/texmf-dist/tex/latex/amsfonts/umsa.fd
+(/home/jmonlong/.TinyTeX/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
 LaTeX Font Info:    Trying to load font information for U+msb on input line 60.
@@ -357,7 +353,7 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 
 {/home/jmonlong/.TinyTeX/texmf-var/fonts/map/pdftex/updmap/pdftex.map}] (./MonlongJeanCV.bbl
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:3: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -374,7 +370,7 @@ Underfull \hbox (badness 10000) detected at line 3
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:8: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -391,7 +387,7 @@ Underfull \hbox (badness 10000) detected at line 8
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:13: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -408,7 +404,7 @@ Underfull \hbox (badness 10000) detected at line 13
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:18: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -425,7 +421,7 @@ Underfull \hbox (badness 10000) detected at line 18
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:23: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -442,7 +438,7 @@ Underfull \hbox (badness 10000) detected at line 23
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:28: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -459,7 +455,7 @@ Underfull \hbox (badness 10000) detected at line 28
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:33: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -476,7 +472,7 @@ Underfull \hbox (badness 10000) detected at line 33
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:38: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -493,7 +489,7 @@ Underfull \hbox (badness 10000) detected at line 38
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:43: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -510,7 +506,7 @@ Underfull \hbox (badness 10000) detected at line 43
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:48: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -527,7 +523,7 @@ Underfull \hbox (badness 10000) detected at line 48
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:53: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -544,7 +540,7 @@ Underfull \hbox (badness 10000) detected at line 53
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:58: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -561,7 +557,7 @@ Underfull \hbox (badness 10000) detected at line 58
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:63: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -578,7 +574,7 @@ Underfull \hbox (badness 10000) detected at line 63
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:68: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -595,7 +591,7 @@ Underfull \hbox (badness 10000) detected at line 68
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:73: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -612,7 +608,7 @@ Underfull \hbox (badness 10000) detected at line 73
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:78: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -629,7 +625,7 @@ Underfull \hbox (badness 10000) detected at line 78
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:83: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -646,7 +642,7 @@ Underfull \hbox (badness 10000) detected at line 83
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:88: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -663,7 +659,7 @@ Underfull \hbox (badness 10000) detected at line 88
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:93: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -680,7 +676,7 @@ Underfull \hbox (badness 10000) detected at line 93
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:98: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -697,7 +693,7 @@ Underfull \hbox (badness 10000) detected at line 98
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:103: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -714,7 +710,7 @@ Underfull \hbox (badness 10000) detected at line 103
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:108: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -731,7 +727,7 @@ Underfull \hbox (badness 10000) detected at line 108
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:113: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -748,7 +744,7 @@ Underfull \hbox (badness 10000) detected at line 113
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:118: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -765,7 +761,7 @@ Underfull \hbox (badness 10000) detected at line 118
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:123: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -782,7 +778,7 @@ Underfull \hbox (badness 10000) detected at line 123
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:128: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -799,7 +795,7 @@ Underfull \hbox (badness 10000) detected at line 128
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:133: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -816,7 +812,7 @@ Underfull \hbox (badness 10000) detected at line 133
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:138: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -833,7 +829,7 @@ Underfull \hbox (badness 10000) detected at line 138
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:143: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -850,7 +846,7 @@ Underfull \hbox (badness 10000) detected at line 143
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:148: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -867,7 +863,7 @@ Underfull \hbox (badness 10000) detected at line 148
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:153: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -884,7 +880,7 @@ Underfull \hbox (badness 10000) detected at line 153
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:158: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -901,7 +897,7 @@ Underfull \hbox (badness 10000) detected at line 158
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:163: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -918,7 +914,7 @@ Underfull \hbox (badness 10000) detected at line 163
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:168: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -935,7 +931,7 @@ Underfull \hbox (badness 10000) detected at line 168
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:173: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -952,7 +948,7 @@ Underfull \hbox (badness 10000) detected at line 173
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:178: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -969,7 +965,7 @@ Underfull \hbox (badness 10000) detected at line 178
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:183: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -986,7 +982,7 @@ Underfull \hbox (badness 10000) detected at line 183
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:188: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1003,7 +999,7 @@ Underfull \hbox (badness 10000) detected at line 188
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:193: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1020,14 +1016,14 @@ Underfull \hbox (badness 10000) detected at line 193
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:198: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.198 \bibitem{Giraffe2021}
-                           
+l.198 \bibitem{Shahatit2026}
+                            
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
@@ -1037,14 +1033,14 @@ Underfull \hbox (badness 10000) detected at line 198
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:203: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.203 \bibitem{Siren2024}
-                         
+l.203 \bibitem{Giraffe2021}
+                           
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
@@ -1054,14 +1050,14 @@ Underfull \hbox (badness 10000) detected at line 203
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:208: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.208 \bibitem{Hoen2013}
-                        
+l.208 \bibitem{Siren2024}
+                         
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
@@ -1071,14 +1067,14 @@ Underfull \hbox (badness 10000) detected at line 208
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:213: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.213 \bibitem{Tan2017}
-                       
+l.213 \bibitem{Hoen2013}
+                        
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
@@ -1088,14 +1084,14 @@ Underfull \hbox (badness 10000) detected at line 213
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:218: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.218 \bibitem{Review2024}
-                          
+l.218 \bibitem{Tan2017}
+                       
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
@@ -1105,14 +1101,14 @@ Underfull \hbox (badness 10000) detected at line 218
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:223: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.223 \bibitem{Tukiainen2017}
-                             
+l.223 \bibitem{Review2024}
+                          
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
@@ -1122,14 +1118,14 @@ Underfull \hbox (badness 10000) detected at line 223
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:228: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.228 \bibitem{Wang2020}
-                        
+l.228 \bibitem{Tukiainen2017}
+                             
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
@@ -1139,14 +1135,14 @@ Underfull \hbox (badness 10000) detected at line 228
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:233: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.233 \bibitem{Yan2024}
-                       
+l.233 \bibitem{Wang2020}
+                        
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
@@ -1156,14 +1152,14 @@ Underfull \hbox (badness 10000) detected at line 233
  []
 
 
-! LaTeX Error: Lonely \item--perhaps a missing list environment.
+./MonlongJeanCV.bbl:238: LaTeX Error: Lonely \item--perhaps a missing list environment.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.238 \bibitem{Yang2017}
-                        
+l.238 \bibitem{Yan2024}
+                       
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
@@ -1172,30 +1168,47 @@ Underfull \hbox (badness 10000) detected at line 238
 [][]
  []
 
+
+./MonlongJeanCV.bbl:243: LaTeX Error: Lonely \item--perhaps a missing list environment.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.243 \bibitem{Yang2017}
+                        
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+Underfull \hbox (badness 10000) detected at line 243
+[][]
+ []
+
 )
-Underfull \hbox (badness 1024) in paragraph at lines 353--353
+Underfull \hbox (badness 1024) in paragraph at lines 357--357
 []|\T1/cmr/m/n/10.95 M Kol-mogorov, KJ Billings-ley, M Mas-toras, M Mered-ith, \T1/cmr/bx/n/10.95 J Mon-long\T1/cmr/m/n/10.95 , ...,
  []
 
- [2] [3] [4] [5] [6] [7] [8] (./MonlongJeanCV.aux)
+[2] [3] [4] [5] [6] [7] [8] (./MonlongJeanCV.aux)
  ***********
 LaTeX2e <2026-06-01>
-L3 programming layer <2026-06-18>
+L3 programming layer <2026-09-09>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 11153 strings out of 469115
- 174494 string characters out of 5458878
- 675775 words of memory out of 5000000
- 39966 multiletter control sequences out of 15000+600000
- 639121 words of font info for 67 fonts, out of 8000000 for 9000
+ 11340 strings out of 468997
+ 180851 string characters out of 5455722
+ 681148 words of memory out of 5000000
+ 40270 multiletter control sequences out of 15000+600000
+ 639889 words of font info for 67 fonts, out of 8000000 for 9000
  36 hyphenation exceptions out of 8191
  89i,6n,93p,413b,616s stack positions out of 10000i,1000n,20000p,200000b,200000s
  </home/jmonlong/.TinyTeX/texmf-var/fonts/pk/ljfour/jknappen/ec/ecti1095.600pk> </home/jmonlong/.TinyTeX/texmf-var/fonts/pk/ljfour/jknappen/ec/ecrm1000.600pk> </home/jmonlong/.TinyTeX/texmf-var/fonts/pk/ljfour/jknappen/ec/ecrm1440.600pk> </home/jmonlong/.TinyTeX/texmf-var/fonts/pk/ljfour/jknappen/ec/ecrm1095.600pk> </home/jmonlong/.TinyTeX/texmf-var/fonts/pk/ljfour/jknappen/ec/eccc1095.600pk> </home/jmonlong/.TinyTeX/texmf-var/fonts/pk/ljfour/jknappen/ec/ecbx1095.600pk> </home/jmonlong/.TinyTeX/texmf-var/fonts/pk/ljfour/jknappen/ec/ecbx1200.600pk> </home/jmonlong/.TinyTeX/texmf-var/fonts/pk/ljfour/jknappen/ec/ecrm0800.600pk> </home/jmonlong/.TinyTeX/texmf-var/fonts/pk/ljfour/jknappen/ec/ecrm1200.600pk>
-Output written on MonlongJeanCV.pdf (8 pages, 137626 bytes).
+Output written on MonlongJeanCV.pdf (8 pages, 137844 bytes).
 PDF statistics:
- 627 PDF objects out of 1000 (max. 8388607)
- 246 compressed objects within 3 object streams
- 65 named destinations out of 1000 (max. 500000)
+ 629 PDF objects out of 1000 (max. 8388607)
+ 248 compressed objects within 3 object streams
+ 66 named destinations out of 1000 (max. 500000)
  1 words of extra memory for PDF output out of 10000 (max. 10000000)
 

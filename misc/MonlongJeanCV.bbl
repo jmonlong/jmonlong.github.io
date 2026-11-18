@@ -131,7 +131,7 @@ R~Lorig-Roach, M~Meredith, {\bf J}~{\bf Monlong}, ..., P~Carnevali, K~Miga, and 
 \newblock {\em \href{http://genome.cshlp.org/lookup/doi/10.1101/gr.278268.123}{Genome Research}}, 2024.
 
 \bibitem{HPRC2preprint}
-JK~Lucas, P~Hebbar, W~Liao, JF~Macias-Velasco, AM~Novak, M~Asri, JR~Balacco, ..., {\bf Jean}~{\bf Monlong}, ..., T~Marschall, KH~Miga, AM~Phillippy, T~Wang, and B~Paten.
+JK~Lucas, P~Hebbar, W~Liao, JF~Macias-Velasco, AM~Novak, M~Asri, JR~Balacco, ..., {\bf J}~{\bf Monlong}, ..., T~Marschall, KH~Miga, AM~Phillippy, T~Wang, and B~Paten.
 \newblock {HPRC2}: A human pangenome reference with near-complete coverage of common genetic variation.
 \newblock {\em \href{https://www.biorxiv.org/content/early/2026/07/22/2026.07.21.739710}{bioRxiv}}, 2026.
 
@@ -194,6 +194,11 @@ A~Seigneurin, O~Francois, J~Labarere, P~Oudeville, {\bf J}~{\bf Monlong}, and M~
 K~Shafin, T~Pesout, R~Lorig-Roach, M~Haukness, HE~Olsen, ..., {\bf J}~{\bf Monlong}, ..., KH~Miga, P~Carnevali, M~Jain, and B~Paten.
 \newblock Nanopore sequencing and the {Shasta} toolkit enable efficient de novo assembly of eleven human genomes.
 \newblock {\em \href{https://www.nature.com/articles/s41587-020-0503-6}{Nature Biotechnology}}, 2020.
+
+\bibitem{Shahatit2026}
+S~Shahatit, {\bf J}~{\bf Monlong}, KD~Makova, and A~Fiston-Lavier.
+\newblock Patterns of transposable element variations in the human pangenome reference consortium v1 dataset.
+\newblock {\em \href{https://doi.org/10.1186/s40246-026-01064-0}{Human Genomics}}, 2026.
 
 \bibitem{Giraffe2021}
 J~Sir{\'e}n*, {\bf J}~{\bf Monlong}*, X~Chang*, AM~Novak*, JM~Eizenga*, C~Markello, JA~Sibbesen, G~Hickey, P~Chang, A~Carroll, N~Gupta, S~Gabriel, TW~Blackwell, A~Ratan, KD~Taylor, SS~Rich, JI~Rotter, D~Haussler, E~Garrison, and B~Paten.

@@ -3,44 +3,44 @@ Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
 The top-level auxiliary file: MonlongJeanCV.aux
 The style file: plain.bst
 Database file #1: JM-publication.bib
-You've used 48 entries,
+You've used 49 entries,
             2118 wiz_defined-function locations,
-            755 strings with 21215 characters,
-and the built_in function-call counts, 23895 in all, are:
-= -- 1914
-> -- 2576
+            760 strings with 21473 characters,
+and the built_in function-call counts, 24197 in all, are:
+= -- 1941
+> -- 2599
 < -- 2
-+ -- 1025
-- -- 974
-* -- 2204
-:= -- 4539
-add.period$ -- 145
-call.type$ -- 48
-change.case$ -- 631
++ -- 1034
+- -- 982
+* -- 2225
+:= -- 4596
+add.period$ -- 148
+call.type$ -- 49
+change.case$ -- 638
 chr.to.int$ -- 0
-cite$ -- 48
-duplicate$ -- 494
-empty$ -- 841
-format.name$ -- 974
-if$ -- 4320
+cite$ -- 49
+duplicate$ -- 504
+empty$ -- 858
+format.name$ -- 982
+if$ -- 4378
 int.to.chr$ -- 0
-int.to.str$ -- 48
-missing$ -- 48
-newline$ -- 243
-num.names$ -- 96
-pop$ -- 631
+int.to.str$ -- 49
+missing$ -- 49
+newline$ -- 248
+num.names$ -- 98
+pop$ -- 638
 preamble$ -- 1
-purify$ -- 583
+purify$ -- 589
 quote$ -- 0
-skip$ -- 348
+skip$ -- 355
 stack$ -- 0
-substring$ -- 275
-swap$ -- 58
+substring$ -- 280
+swap$ -- 59
 text.length$ -- 2
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 192
+type$ -- 196
 warning$ -- 0
-while$ -- 99
-width$ -- 50
-write$ -- 486
+while$ -- 101
+width$ -- 51
+write$ -- 496
