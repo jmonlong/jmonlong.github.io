@@ -11,6 +11,16 @@
     <atom:link href="/" rel="self" type="application/rss+xml" />
     
     <item>
+      <title>Pangenomes for Disease Genomics</title>
+      <link>/talk/genomeinformatics2026/</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>/talk/genomeinformatics2026/</guid>
+      <description>&lt;p&gt;test&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
       <title>Intérêt d’une référence du pangénome humain pour l’étude des variants structuraux</title>
       <link>/talk/aclf-2025/</link>
       <pubDate>Wed, 01 Oct 2025 00:00:00 +0000</pubDate>
@@ -356,15 +366,6 @@ Among others, bioinformatics techniques for variant annotation and interpretatio
       <pubDate>Tue, 14 Mar 2023 00:00:00 +0000</pubDate>
       
       <guid>/teaching/acmg23/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Pangenomes: incorporating diversity into genomic analyses</title>
-      <link>/talk/googlegenomicsdeepdive2022/</link>
-      <pubDate>Tue, 04 Oct 2022 00:00:00 +0000</pubDate>
-      
-      <guid>/talk/googlegenomicsdeepdive2022/</guid>
       <description></description>
     </item>
     
