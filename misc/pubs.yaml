@@ -12857,3 +12857,53 @@
     - lastname: Paten
       firstname: Benedict
       position: last
+- title: "An updated Parakit approach resolves a complex CYP21A2 genotype with multiple variants and RCCX modules"
+  doi: 10.1016/j.genrep.2026.102731
+  type: article
+  journal: "Gene Reports"
+  year: 2026
+  url: "https://doi.org/10.1016/j.genrep.2026.102731"
+  ncited: 0
+  authors:
+    - lastname: Milandri
+      firstname: Julie
+      position: first
+    - lastname: Mallet
+      firstname: Delphine
+      position: middle
+    - lastname: Monlong
+      firstname: Jean
+      position: middle
+    - lastname: Ladjouze
+      firstname: Asmahane
+      position: middle
+    - lastname: Roucher‐Boulez
+      firstname: Florence
+      position: middle
+    - lastname: Gandin
+      firstname: Diane
+      position: middle
+    - lastname: Bădulescu
+      firstname: Roxana
+      position: middle
+    - lastname: Plotton
+      firstname: Ingrid
+      position: middle
+    - lastname: Testard
+      firstname: Quentin
+      position: middle
+    - lastname: Ben-Hassen
+      firstname: Genna
+      position: middle
+    - lastname: Rachid
+      firstname: Nassima
+      position: middle
+    - lastname: Abbas
+      firstname: Ouessila
+      position: middle
+    - lastname: Menassa
+      firstname: Rita
+      position: middle
+    - lastname: Teoli
+      firstname: Jordan
+      position: middle
